@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+    <g fill="#ffd166">
+        <circle cx="90" cy="100" r="3"/>
+        <circle cx="150" cy="70" r="2"/>
+        <circle cx="480" cy="90" r="3"/>
+        <circle cx="530" cy="160" r="2"/>
+        <circle cx="70" cy="400" r="2"/>
+        <circle cx="520" cy="420" r="3"/>
+    </g>
+    <circle cx="300" cy="300" r="180" fill="#fff3c4"/>
+    <circle cx="240" cy="250" r="35" fill="#f2d99b"/>
+    <circle cx="350" cy="340" r="45" fill="#f2d99b"/>
+    <circle cx="300" cy="190" r="18" fill="#f2d99b"/>
+    <circle cx="390" cy="230" r="22" fill="#f2d99b"/>
+    <circle cx="210" cy="360" r="24" fill="#f2d99b"/>
+    <circle cx="320" cy="420" r="14" fill="#f2d99b"/>
+</svg>
