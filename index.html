@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clube do Céu</title>
+    <meta name="description" content="Clube de astronomia com dicas de observação e calculadora de aumento de telescópio.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topo">
+        <a class="logo" href="#">Clube do Céu</a>
+        <nav>
+            <ul class="menu">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#calculadora">Calculadora</a></li>
+                <li><a href="#encontros">Encontros</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div>
+                <h1>Olhe para cima</h1>
+                <p>O Clube do Céu reúne gente que gosta de olhar estrelas, planetas e a Lua. Não precisa ter telescópio para participar.</p>
+                <a class="botao" href="#calculadora">Calcular aumento</a>
+            </div>
+            <img src="img/telescopio.svg" alt="Desenho de um telescópio apontado para o céu estrelado">
+        </section>
+        <section id="sobre" class="secao sobre">
+            <div>
+                <h2>Um clube para curiosos</h2>
+                <p>A gente se encontra para observar o céu e trocar dicas. Cada encontro tem uma explicação curta e tempo livre para olhar pelo telescópio.</p>
+                <ul class="lista">
+                    <li>Observação da Lua e dos planetas</li>
+                    <li>Dicas para usar binóculos</li>
+                    <li>Noções básicas de astronomia</li>
+                    <li>Encontros abertos para iniciantes</li>
+                </ul>
+            </div>
+            <img src="img/lua.svg" alt="Desenho da Lua com estrelas ao redor">
+        </section>
+        <section id="calculadora" class="secao">
+            <div class="calculadora">
+                <h2>Calculadora de aumento</h2>
+                <p>Informe os dados do telescópio para ver quantas vezes a imagem aumenta.</p>
+                <form id="form-aumento" novalidate>
+                    <div class="formulario">
+                        <div class="campo">
+                            <label for="focal">Focal do telescópio (mm)</label>
+                            <input type="number" id="focal" name="focal" min="200" max="3000" step="10" required>
+                        </div>
+                        <div class="campo">
+                            <label for="ocular">Focal da ocular (mm)</label>
+                            <input type="number" id="ocular" name="ocular" min="4" max="50" step="1" required>
+                        </div>
+                        <div class="campo">
+                            <label for="barlow">Fator da Barlow</label>
+                            <input type="number" id="barlow" name="barlow" min="1" max="3" step="0.5" value="1" required>
+                        </div>
+                        <button class="botao" type="submit">Calcular</button>
+                    </div>
+                </form>
+                <p id="erro" class="erro" role="alert" hidden></p>
+                <div id="resultado" class="resultado" aria-live="polite" hidden>
+                    <h3>Aumento</h3>
+                    <p><strong id="aumento"></strong></p>
+                </div>
+            </div>
+        </section>
+        <section id="encontros" class="secao">
+            <h2>Encontros</h2>
+            <p>Os encontros acontecem no terraço da escola. Em noite de chuva, a atividade é cancelada.</p>
+            <ol class="lista">
+                <li>Sexta, 20h: observação da Lua</li>
+                <li>Sábado, 19h: planetas e constelações</li>
+                <li>Última quinta do mês, 20h: noite de dúvidas</li>
+            </ol>
+        </section>
+    </main>
+    <footer>
+        <p>Clube do Céu 2026</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
